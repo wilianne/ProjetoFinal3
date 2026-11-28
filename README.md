@@ -62,6 +62,4 @@ Nenhuma técnica aqui descrita deve ser aplicada em sistemas reais sem autoriza�
 
 **Responsável Técnico:** **Wilianne Paixão**
 
-📧 Email: *wilianne.paixao.sec@protonmail.com*
-
-📱 Telefone: _(61) 99123-7788_
+📧 williannequaresmapaixao@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/wilianne-paixao/) · 🐙 [GitHub](https://github.com/wilianne)
